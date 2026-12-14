@@ -1,0 +1,16 @@
+[
+  {
+    "urlref": "/doc/implementatiemodel/master",
+    "seealso": "/doc/implementatiemodel/master/ontwerpdocument/2.22.0-RC1",
+    "type": "ap"
+  },
+  {
+    "urlref": "/doc/implementatiemodel/master/ontwerpdocument/2.22.0-RC1",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenenverkeer",
+    "branchtag": "db44aed7b4991f381b1c7384eae43046bda95c4e",
+    "name": "master-otl",
+    "navigation": {
+      "prev": ""
+    }
+  }
+]
