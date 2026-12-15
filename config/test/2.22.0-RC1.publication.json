@@ -457,7 +457,7 @@
   {
     "urlref": "/doc/vocabularium/wegenenverkeer/onderdeel/ontwerpdocument/2.22.0-RC1",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenenverkeer",
-    "branchtag": "449987f0e16aa121b0ae56d6198149a5f1917f9b",
+    "branchtag": "f623b1718f7690830ff9269077f6cb37f7de6d56",
     "name": "onderdeel",
     "navigation": {
       "prev": ""
@@ -467,7 +467,7 @@
   {
     "urlref": "/doc/vocabularium/wegenenverkeer/installatie/ontwerpdocument/2.22.0-RC1",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenenverkeer",
-    "branchtag": "449987f0e16aa121b0ae56d6198149a5f1917f9b",
+    "branchtag": "f623b1718f7690830ff9269077f6cb37f7de6d56",
     "name": "installatie",
     "navigation": {
       "prev": ""
@@ -528,7 +528,7 @@
   {
     "urlref": "/doc/implementatiemodel/riolering/ontwerpdocument/2.22.0-RC1",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenenverkeer",
-    "branchtag": "449987f0e16aa121b0ae56d6198149a5f1917f9b",
+    "branchtag": "f623b1718f7690830ff9269077f6cb37f7de6d56",
     "name": "riolering",
     "navigation": {
       "prev": ""
@@ -1090,7 +1090,7 @@
   {
     "urlref": "/doc/implementatiemodel/waterlopen/ontwerpdocument/2.22.0-RC1",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-wegenenverkeer",
-    "branchtag": "449987f0e16aa121b0ae56d6198149a5f1917f9b",
+    "branchtag": "f623b1718f7690830ff9269077f6cb37f7de6d56",
     "name": "waterlopen",
     "navigation": {
       "prev": ""
